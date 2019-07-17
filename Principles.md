@@ -161,7 +161,7 @@ These are the principles we should apply to our work:
 <p style="margin: 0in; font-family: Calibri; font-size: 12.0pt; text-align: center;"><span style="background: #00B0F0;">Tech Tasks</span></p>
 </td>
 <td style="vertical-align: top; width: 3.1263in; padding: 4pt 4pt 4pt 4pt; border: 1pt solid #A3A3A3;">
-<p style="margin: 0in; font-family: Calibri; font-size: 12.0pt;">Should be recorded in a decision log (on Git) then moved off the board within 10 days.</p>
+<p style="margin: 0in; font-family: Calibri; font-size: 12.0pt;">Should be recorded in the <a href=https://github.com/DFE-Digital/npd-find-and-explore/wiki/Decision-Log>decision log</a> then moved off the board within 10 days.</p>
 </td>
 </tr>
 </tbody>
