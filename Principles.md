@@ -1,3 +1,5 @@
+These are the principles we should apply to our work:
+
 `<table style="direction: ltr; border-collapse: collapse; border: 1pt solid #A3A3A3;">
 <tbody>
 <tr>
