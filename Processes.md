@@ -1,0 +1,1 @@
+These are the processes that the project will be completing during its Lifecyle. 
