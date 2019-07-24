@@ -1,12 +1,12 @@
 ## Work in Progress limits
 Limited to 3 tickets per team member which are in the following status:
 * Discovery
- * Doing
- * Review
+  * Doing
+  * Review
 * Delivery
- * Doing
- * Test
- * Ready to Release
+  * Doing
+  * Test
+  * Ready to Release
 
 ## Tickets
 <table style="border-collapse: collapse; border-image-outset: 0; border-image-repeat: stretch; border-image-slice: 100%; border-image-source: none; border-image-width: 1; border: 0.66px none #000000;">
