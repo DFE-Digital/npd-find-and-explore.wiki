@@ -12,4 +12,6 @@ These are the decisions we have made so far.
 
 **2. Git tickets:** Create tickets for delivery phase only - so we can track releases in git. (19/07/19)
 
-**3. Low priority feedback from Accesibility Report:** This is required to reach a AAA accesibilty rating which we do not inteend to attain (aiming for AA) so therefore won't address this feedback. (22/07/19) 
+**3. Low priority feedback from Accessibility Report:** This is required to reach a AAA accessibility rating which we do not intend to attain (aiming for AA) so therefore won't address this feedback. (22/07/19) 
+
+**4. Release & Versioning Strategy:** Due to the nature of the Find and Explore being a sub-service of the National Pupil Database, Features and Patches (bug fixes) will be pushed to live as and when they are ready. We will not have versioning as we have a small user base, no of whom develop against F&E therefore do don't have a dependency on a particle version so there will always just be one version.
