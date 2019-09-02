@@ -1,4 +1,4 @@
-This is the repository for decisions at a project level. 
+This is the repository for decisions at a project level as referenced in the Project [RAID](https://docs.google.com/spreadsheets/d/17hwWB93CplXD_djV0owVYgAK_H3MrwGbGIDACaDKHbc/edit#gid=257235379). 
 
 **Origin:**
 * As a result of the discovery work an idea gets reviewed once it has completed the process. It will either be accepted (and moved to the [Delivery Board](https://github.com/DFE-Digital/npd-find-and-explore/projects/1) or rejected and recorded here before the ticket is eventually achieved on the Discovery Board. 
