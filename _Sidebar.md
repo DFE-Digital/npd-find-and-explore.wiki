@@ -1,6 +1,6 @@
 # Menu
 * [Home](https://github.com/DFE-Digital/npd-find-and-explore/wiki)
-* [Releases](https://github.com/DFE-Digital/npd-find-and-explore/wiki/Releases)
+* [Feature Release Process](https://github.com/DFE-Digital/npd-find-and-explore/wiki/Feature-Release-Process)
 * Project Docs
   * [RAID](https://github.com/DFE-Digital/npd-find-and-explore/wiki/Project-RAID)
    * [Decision Log](https://github.com/DFE-Digital/npd-find-and-explore/wiki/Decision-Log)
