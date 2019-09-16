@@ -16,3 +16,5 @@ These are the decisions we have made so far.
 
 **4. Release & Versioning Strategy:** Due to the nature of the Find and Explore being a sub-service of the National Pupil Database, Features and Patches (bug fixes) will be pushed to live as and when they are ready. We will not have versioning as we have a small user base, no of whom develop against F&E therefore do don't have a dependency on a particle version so there will always just be one version. (28/08/19)
 
+**4. Content on Hover/Focus:** This was flagged up with accessibility testing but doesn't need to be fixed as it is functanality within the admin console(not pubically avalaible) which does not fall within accesibility remit. (16/09/19)
+
