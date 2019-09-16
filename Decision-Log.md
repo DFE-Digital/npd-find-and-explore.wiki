@@ -9,10 +9,10 @@ This is the repository for decisions at a project level as referenced in the Pro
 These are the decisions we have made so far. 
 
 **1. User Stories:** Develop user stories and acceptance criteria in the 3 amigos stage of the delivery phase - to save time and effort and only do it when it is needed. (19/07/19)
->> The 3 Amigos stage has now been incorporated implicitly in the Feature WIP phase. (19/09/19)
+> The 3 Amigos stage has now been incorporated implicitly in the Feature WIP phase. (19/09/19)
 
 **2. Git tickets:** Create tickets for delivery phase only - so we can track releases in git. (19/07/19)
->> This has now been superseded and there is a git board for both boards to keep track of all the tickets. (19/09/19)
+> This has now been superseded and there is a git board for both boards to keep track of all the tickets. (19/09/19)
 
 **3. Low priority feedback from Accessibility Report:** This is required to reach a AAA accessibility rating which we do not intend to attain (aiming for AA) so therefore won't address this feedback. (22/07/19) 
 
