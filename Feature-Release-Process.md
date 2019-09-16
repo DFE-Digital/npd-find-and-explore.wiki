@@ -6,7 +6,7 @@ KanBan policies are [here](https://github.com/DFE-Digital/npd-find-and-explore/w
 
 Features can also be tracked from Roadmap to Releases:
 * [F&E Roadmap](https://github.com/DFE-Digital/npd-find-and-explore/milestone/3) - New feature ideas and features that are in the discover phase
-* [F&E Releases](https://github.com/DFE-Digital/npd-find-and-explore/milestone/2) - Features that have been validated in the discovery phase are either in development or have been released
+* [F&E Release](https://github.com/DFE-Digital/npd-find-and-explore/milestone/2) - Features that have been validated in the discovery phase are either in development or have been released
  
 In addition to this there is a [Public Beta Launch](https://github.com/DFE-Digital/npd-find-and-explore/milestone/1) milestone to track feature or bugs that are required to complete before Public Beta launch of F&E. 
 
