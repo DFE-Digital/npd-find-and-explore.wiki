@@ -1,5 +1,8 @@
 # Menu
 * [Home](https://github.com/DFE-Digital/npd-find-and-explore/wiki)
+* Releases
+  * [Public Beta Features and Bugs](https://github.com/DFE-Digital/npd-find-and-explore/milestone/1)
+  * [Ongoing Release of Features](https://github.com/DFE-Digital/npd-find-and-explore/milestone/2)
 * Project Docs
   * [RAID](https://github.com/DFE-Digital/npd-find-and-explore/wiki/Project-RAID)
    * [Decision Log](https://github.com/DFE-Digital/npd-find-and-explore/wiki/Decision-Log)
